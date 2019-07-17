@@ -1,4 +1,4 @@
 * [Overview](home)
-* API
+* [API](api)
   * Environment
   * ExceptionistTrait
