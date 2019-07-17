@@ -15,8 +15,8 @@ This is an overview of the complete API.
     * `private $ExceptionistLog : array`
     * `private $ExceptionistReportingLevel : int`
 
-    * `private function log(Exception $exception, [int $level = Environment::E_LEVEL_DEBUG]): void`
-    * `private function getExceptionistLogs([int $level = Environment::E_LEVEL_DEBUG]): array`
+    * `private function log( ... ): void`
+    * `private function getExceptionistLogs( ... ): array`
     * `private function getLastExceptionistLog(): array`
 
     
